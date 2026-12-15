@@ -1,0 +1,7 @@
+আপনার ফোনের ৪টি স্ক্রিনশট এই ফোল্ডারে রাখুন এবং নামগুলো নিচের মতো দিন:
+- home.png
+- budgets.png
+- transactions.png
+- photography.png
+
+তাহলে GitHub-এ push করার সাথে সাথে README.md-এ স্ক্রিনশটগুলো সুন্দরভাবে দেখাবে!
