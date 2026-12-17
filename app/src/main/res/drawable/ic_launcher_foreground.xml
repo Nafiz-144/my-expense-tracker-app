@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Clean minimalist wallet outline + clasp -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M34,36 C30.69,36 28,38.69 28,42 L28,68 C28,71.31 30.69,74 34,74 L74,74 C77.31,74 80,71.31 80,68 L80,62 L66,62 C62.69,62 60,59.31 60,56 L60,52 C60,48.69 62.69,46 66,46 L80,46 L80,42 C80,38.69 77.31,36 74,36 Z" />
+    <!-- Wallet clasp pill on the right -->
+    <path
+        android:fillColor="#FFE5DEFF"
+        android:pathData="M66,49 L80,49 C81.66,49 83,50.34 83,52 L83,56 C83,57.66 81.66,59 80,59 L66,59 C64.34,59 63,57.66 63,56 L63,52 C63,50.34 64.34,49 66,49 Z" />
+    <!-- Clasp dot -->
+    <path
+        android:fillColor="#FF6C3CE9"
+        android:pathData="M69,54 m-2.5,0 a2.5,2.5 0 1,0 5,0 a2.5,2.5 0 1,0 -5,0" />
+    <!-- Minimalist upward trend line accent inside wallet -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M36,62 L44,54 L50,58 L57,49"
+        android:strokeColor="#FF6C3CE9"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.2" />
+</vector>

@@ -1,44 +1,19 @@
-# Dependencies
-node_modules/
-mobile/node_modules/
 
-# Expo & Build outputs
-.expo/
-mobile/.expo/
-dist/
-mobile/dist/
-dist-test/
-mobile/dist-test/
-web-build/
-mobile/web-build/
-mobile/expo-env.d.ts
+# Gradle
+.gradle/
+**/build/
 
-# Native / Signing
-*.jks
-*.p8
-*.p12
-*.key
-*.mobileprovision
-*.orig.*
-.kotlin/
-/mobile/ios
-/mobile/android
-
-# Environment & Secrets
-.env
-.env*.local
-*.pem
-google-services.json
-GoogleService-Info.plist
-
-# IDE & OS
-.vscode/
+# Android Studio
 .idea/
-.DS_Store
-*.tsbuildinfo
+*.iml
 
-# Logs
-npm-debug.*
-yarn-debug.*
-yarn-error.*
-*.log
+# Local SDK configuration
+local.properties
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build outputs
+*.apk
+*.aab
